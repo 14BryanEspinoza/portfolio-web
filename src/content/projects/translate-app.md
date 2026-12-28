@@ -2,7 +2,7 @@
 order: 3
 title: "TranslateApp"
 description: "Traductor con 15 idiomas, swap de idiomas, copiado, lectura en voz alta e historial reciente con React 19, Zod y la API de MyMemory."
-image: "../../assets/translate-app.png"
+image: "../../assets/translate-app.webp"
 imageAlt: "Preview de TranslateApp"
 topic: ["React", "TypeScript", "TailwindCSS", "Zod"]
 url:
