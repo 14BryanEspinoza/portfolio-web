@@ -1,5 +1,5 @@
 ---
-order: 2
+order: 11
 title: "Deli Hots"
 description: "Landing y pedidos de restaurante: catálogo desde una API REST, carrusel e islands de Astro."
 image: "../../assets/deli-hots.png"
