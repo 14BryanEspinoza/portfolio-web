@@ -57,14 +57,14 @@ pnpm format
 
 La página principal (`/`) organiza el portfolio en estas secciones:
 
-| Sección     | Contenido                                                                                                              |
-| ----------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Inicio      | Presentación de Bryan, especialidad frontend, enlaces de acción, retrato y texto animado.                              |
-| Proyectos   | Trece proyectos ordenados por su campo `order`, con imagen, descripción, tecnologías y enlaces a demo y código fuente. |
-| Sobre mí    | Motivación, objetivos e información personal/profesional.                                                              |
-| Stack       | Tecnologías y herramientas agrupadas en Frontend, Herramientas, Backend, Database, Calidad e IA, con nivel indicado.   |
-| Trayectoria | Formación y experiencia desde 2020, con enlace a la constancia de Mentors International.                               |
-| Contacto    | Correo, WhatsApp, redes sociales y formulario de mensaje.                                                              |
+| Sección     | Contenido                                                                                                                                                                                                                                              |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Inicio      | Presentación de Bryan, especialidad frontend, enlaces de acción, retrato y texto animado.                                                                                                                                                              |
+| Proyectos   | Trece proyectos ordenados por su campo `order`, con imagen, descripción, tecnologías y enlaces a demo y código fuente. Incluye filtros por tecnología (Todos, Full-Stack, React, Astro) en el cliente; sin JavaScript se muestran los trece proyectos. |
+| Sobre mí    | Motivación, objetivos e información personal/profesional.                                                                                                                                                                                              |
+| Stack       | Tecnologías y herramientas agrupadas en Frontend, Herramientas, Backend, Database, Calidad e IA, con nivel indicado.                                                                                                                                   |
+| Trayectoria | Formación y experiencia desde 2020, con enlace a la constancia de Mentors International.                                                                                                                                                               |
+| Contacto    | Correo, WhatsApp, redes sociales y formulario de mensaje.                                                                                                                                                                                              |
 
 La navegación incluye anclas a las secciones y un enlace para descargar el CV (`public/bryan-espinoza-cv.pdf`). También está disponible la constancia de Mentors International (`public/mentors.pdf`).
 
