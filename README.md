@@ -152,7 +152,7 @@ Los niveles de dominio de esta lista son los que aparecen en la interfaz del sit
 ├── src/
 │   ├── assets/
 │   │   ├── fonts/
-│   │   ├── Bryan.jpeg
+│   │   ├── Bryan.webp
 │   │   └── imágenes de los trece proyectos
 │   ├── components/
 │   │   ├── Badged.astro
