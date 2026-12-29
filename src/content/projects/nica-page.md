@@ -1,8 +1,8 @@
 ---
-order: 1
+order: 10
 title: "Nica Page"
 description: "Guía turística de Nicaragua con cinco secciones de contenido modeladas con Content Collections y tipadas en TypeScript."
-image: "../../assets/nica-page.png"
+image: "../../assets/nica-page.webp"
 imageAlt: "Preview de Nica Page"
 topic: ["Astro", "TailwindCSS", "TypeScript", "Collections"]
 url:

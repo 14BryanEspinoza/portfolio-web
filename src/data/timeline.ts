@@ -37,10 +37,17 @@ export const timeline: TimelineEntry[] = [
     contentSide: "right",
   },
   {
-    title: "Próximo paso: camino Full-Stack",
+    title: "Primer proyecto Full-Stack",
+    date: "2026",
+    description:
+      "Construí y desplegué mi primer sistema full-stack: gestión académica con React 19, Express 5 y SQLite, con autenticación, reportes y exportación CSV.",
+    contentSide: "left",
+  },
+  {
+    title: "Consolidar mi perfil Full-Stack",
     date: "2027 · Plan",
     description:
-      "Plan en preparación para ampliar mi formación en desarrollo Backend y Database, explorando nuevas tecnologías y arquitecturas con el objetivo de consolidarme como desarrollador Full-Stack.",
-    contentSide: "left",
+      "Seguir profundizando en backend, bases de datos y arquitecturas para consolidarme como desarrollador Full-Stack.",
+    contentSide: "right",
   },
 ];

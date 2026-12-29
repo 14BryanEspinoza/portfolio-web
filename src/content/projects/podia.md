@@ -1,8 +1,8 @@
 ---
-order: 3
+order: 12
 title: "Podia"
 description: "Recreación del challenge Podia con foco en performance: AVIF/WebP y cero fuentes externas."
-image: "../../assets/podia.png"
+image: "../../assets/podia.webp"
 imageAlt: "Preview de Podia"
 topic: ["Astro", "TailwindCSS", "TypeScript"]
 url:

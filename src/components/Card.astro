@@ -29,6 +29,9 @@ const {
 ---
 
 <article
+  data-project-card
+  data-project-title={title}
+  data-topics={topic.map((topic) => topic.toLowerCase()).join(" ")}
   class:list={[
     "group flex flex-col overflow-hidden rounded-2xl border border-gray-muted bg-black-dark transition-all duration-300 hover:border-gray-slate hover:shadow-lg hover:shadow-indigo-vibrant/5",
     featured && "lg:col-span-3 lg:flex-row",
@@ -50,6 +53,7 @@ const {
           : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
       }
       formats={["avif", "webp"]}
+      fallbackFormat="webp"
       loading="lazy"
       decoding="async"
       class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"

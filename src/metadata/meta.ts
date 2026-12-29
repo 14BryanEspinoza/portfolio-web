@@ -18,9 +18,9 @@ interface MetaProps {
 export const meta: MetaProps = {
   title: "Bryan Espinoza — Desarrollador Frontend",
   description:
-    "Portafolio de Bryan Espinoza, Desarrollador Frontend. Descubre proyectos web modernos, rápidos y accesibles desarrollados con Astro, TypeScript y Tailwind CSS.",
+    "Portafolio de Bryan Espinoza, Desarrollador Frontend. Proyectos web y full-stack modernos, rápidos y accesibles con Astro, React, TypeScript y Tailwind CSS.",
   keywords:
-    "Bryan Espinoza, 14BryanEspinoza, portafolio web, desarrollador frontend, frontend developer, desarrollo web, Astro, TypeScript, JavaScript, Tailwind CSS, UI/UX, responsive design, desarrollador web Nicaragua",
+    "Bryan Espinoza, 14BryanEspinoza, portafolio web, desarrollador frontend, frontend developer, desarrollo web, Astro, React, TypeScript, JavaScript, Tailwind CSS, Vite, Zod, Express, SQLite, desarrollo full-stack, UI/UX, responsive design, desarrollador web Nicaragua",
   author: "14BryanEspinoza",
   siteName: "Bryan Espinoza - Frontend Developer",
   image: new URL(`${base}og-image.png`, site).href,

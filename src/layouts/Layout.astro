@@ -12,6 +12,7 @@ import { socialNetworks } from "@data/links";
 import JsonLd from "@components/JsonLd.astro";
 import Navbar from "@layouts/Navbar.astro";
 import Link from "@components/Link.astro";
+import monoFont from "@assets/fonts/jetbrains-mono-latin.woff2?url";
 import "../styles/global.css";
 
 const {
@@ -41,6 +42,12 @@ const personJsonLd = {
     "React",
     "TypeScript",
     "Tailwind CSS",
+    "Vite",
+    "Zod",
+    "Node.js",
+    "Express",
+    "SQLite",
+    "Vitest",
     "Web Performance",
     "Web Accessibility",
   ],
@@ -54,6 +61,13 @@ const personJsonLd = {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
     <meta name="theme-color" content="#030712" />
+    <link
+      rel="preload"
+      href={monoFont}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
 
     <meta name="description" content={description || meta.description} />
     <meta name="keywords" content={keywords || meta.keywords} />

@@ -3,7 +3,7 @@ import { Picture } from "astro:assets";
 import ContainerText from "@components/ContainerText.astro";
 import CTA from "@components/CTA.astro";
 import Typewriter from "@components/Typewriter.astro";
-import Bryan from "@assets/Bryan.jpeg";
+import Bryan from "@assets/Bryan.webp";
 ---
 
 <section class="relative isolate flex min-h-[calc(100dvh-4.25rem)] w-full flex-col items-center justify-center overflow-hidden bg-black-deep px-5 py-16 text-center sm:px-8 lg:px-12 lg:py-20">
@@ -21,6 +21,7 @@ import Bryan from "@assets/Bryan.jpeg";
           width={640}
           height={640}
           formats={["avif", "webp"]}
+          fallbackFormat="webp"
           priority
           class="size-full object-cover"
         />
@@ -34,8 +35,8 @@ import Bryan from "@assets/Bryan.jpeg";
         heading
         classNameDiv="text-center lg:text-left"
       >
-        Interfaces rápidas y accesibles con Astro y TypeScript, y un flujo de
-        trabajo potenciado por IA.
+        Interfaces rápidas y accesibles con Astro, React y TypeScript, y un
+        flujo de trabajo potenciado por IA.
       </ContainerText>
 
       <CTA className="lg:justify-start" />

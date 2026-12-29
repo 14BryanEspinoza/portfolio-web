@@ -57,25 +57,34 @@ pnpm format
 
 La página principal (`/`) organiza el portfolio en estas secciones:
 
-| Sección     | Contenido                                                                                                               |
-| ----------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Inicio      | Presentación de Bryan, especialidad frontend, enlaces de acción, retrato y texto animado.                               |
-| Proyectos   | Cuatro proyectos ordenados por su campo `order`, con imagen, descripción, tecnologías y enlaces a demo y código fuente. |
-| Sobre mí    | Motivación, objetivos e información personal/profesional.                                                               |
-| Stack       | Tecnologías y herramientas agrupadas en Frontend, Herramientas, Backend, Database, Calidad e IA, con nivel indicado.    |
-| Trayectoria | Formación y experiencia desde 2020, con enlace a la constancia de Mentors International.                                |
-| Contacto    | Correo, WhatsApp, redes sociales y formulario de mensaje.                                                               |
+| Sección     | Contenido                                                                                                                                                                                                                                              |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Inicio      | Presentación de Bryan, especialidad frontend, enlaces de acción, retrato y texto animado.                                                                                                                                                              |
+| Proyectos   | Trece proyectos ordenados por su campo `order`, con imagen, descripción, tecnologías y enlaces a demo y código fuente. Incluye filtros por tecnología (Todos, Full-Stack, React, Astro) en el cliente; sin JavaScript se muestran los trece proyectos. |
+| Sobre mí    | Motivación, objetivos e información personal/profesional.                                                                                                                                                                                              |
+| Stack       | Tecnologías y herramientas agrupadas en Frontend, Herramientas, Backend, Database, Calidad e IA, con nivel indicado.                                                                                                                                   |
+| Trayectoria | Formación y experiencia desde 2020, con enlace a la constancia de Mentors International.                                                                                                                                                               |
+| Contacto    | Correo, WhatsApp, redes sociales y formulario de mensaje.                                                                                                                                                                                              |
 
 La navegación incluye anclas a las secciones y un enlace para descargar el CV (`public/bryan-espinoza-cv.pdf`). También está disponible la constancia de Mentors International (`public/mentors.pdf`).
 
 ### Proyectos destacados
 
-| Proyecto  | Descripción                                                                                                       | Tecnologías / temas                                | Demo                                                                                                                    |
-| --------- | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Nica Page | Guía turística de Nicaragua con cinco secciones de contenido modeladas mediante Content Collections y TypeScript. | Astro, Tailwind CSS, TypeScript, Collections       | [Ver demo](https://14bryanespinoza.github.io/nica-page/) · [Repositorio](https://github.com/14bryanespinoza/nica-page/) |
-| Deli Hots | Landing y pedidos de restaurante, catálogo desde una API REST, carrusel e islands de Astro.                       | Astro, Tailwind CSS, TypeScript, API REST, Islands | [Ver demo](https://14bryanespinoza.github.io/deli-hots/) · [Repositorio](https://github.com/14bryanespinoza/deli-hots/) |
-| Podia     | Recreación de un challenge con foco en rendimiento, imágenes AVIF/WebP y sin fuentes externas.                    | Astro, Tailwind CSS, TypeScript                    | [Ver demo](https://14bryanespinoza.github.io/podia/) · [Repositorio](https://github.com/14bryanespinoza/podia/)         |
-| Ableton   | Recreación responsive de un challenge de Frontend Practice, con optimización de assets y fuentes.                 | Astro, Tailwind CSS, TypeScript                    | [Ver demo](https://14bryanespinoza.github.io/ableton/) · [Repositorio](https://github.com/14bryanespinoza/ableton/)     |
+| Proyecto                     | Descripción                                                                                                                                           | Tecnologías / temas                                | Demo                                                                                                                                   |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Sistema de Gestión Académica | Sistema de gestión académica full-stack: autenticación, estudiantes, notas, reportes con gráficos y exportación CSV con React 19, Express 5 y SQLite. | React, TypeScript, Express, SQLite, Full-Stack     | [Ver demo](https://note-management-system-tawny.vercel.app) · [Repositorio](https://github.com/14BryanEspinoza/note-management-system) |
+| FakeStore                    | Tienda virtual de práctica con catálogo, búsqueda, filtros, carrito persistente y perfil editable con React 19, React Router 7 y Zod.                 | React, TypeScript, Tailwind CSS, Zod               | [Ver demo](https://fakestore-two-ashy.vercel.app) · [Repositorio](https://github.com/14BryanEspinoza/fake-store)                       |
+| TranslateApp                 | Traductor con 15 idiomas, swap de idiomas, copiado, lectura en voz alta e historial reciente con React 19, Zod y la API de MyMemory.                  | React, TypeScript, Tailwind CSS, Zod               | [Ver demo](https://translate-app-two-ochre.vercel.app/) · [Repositorio](https://github.com/14BryanEspinoza/translate-app)              |
+| Space Tourism                | Sitio de turismo espacial con cuatro rutas estáticas, fondos art-directed y tabs accesibles con estado en la URL, con Astro 7 y Zod.                  | Astro, Tailwind CSS, TypeScript, Zod               | [Ver demo](https://14bryanespinoza.github.io/space-tourism/) · [Repositorio](https://github.com/14BryanEspinoza/space-tourism)         |
+| Rest Countries               | Explorador de los 250 países con búsqueda sin acentos, filtro por región, orden configurable y página estática por país con tema claro/oscuro.        | Astro, Tailwind CSS, TypeScript, Zod               | [Ver demo](https://14bryanespinoza.github.io/rest-countries/) · [Repositorio](https://github.com/14BryanEspinoza/rest-countries)       |
+| GitHub Profile               | Explorador de perfiles de GitHub con búsqueda con debounce, perfil, repositorios públicos, errores tipados y validación con Zod.                      | React, TypeScript, Tailwind CSS, Zod               | [Ver demo](https://github-profile-nine-pink.vercel.app) · [Repositorio](https://github.com/14BryanEspinoza/github-profile)             |
+| Games App                    | Arcade de minijuegos con Piedra, Papel o Tijera, Lagarto y Spock, Ahorcado y Laberinto, reto diario y puntajes validados con Zod.                     | React, TypeScript, Tailwind CSS, Zod               | [Ver demo](https://games-app-14be.vercel.app/) · [Repositorio](https://github.com/14BryanEspinoza/games-app)                           |
+| Dashboard App                | Panel de inventario y ventas con KPIs, gráficos de ingresos, órdenes con deshacer, clientes y respaldos CSV/JSON validados con Zod.                   | React, TypeScript, Tailwind CSS, Chart.js          | [Ver demo](https://dashboard-app-eight-blond.vercel.app/) · [Repositorio](https://github.com/14BryanEspinoza/dashboard-app)            |
+| Todo App                     | Gestor de tareas con filtros, búsqueda sin acentos, prioridades, vencimientos, tema claro/oscuro y respaldos JSON validados con Zod.                  | React, TypeScript, Tailwind CSS, Zod               | [Ver demo](https://todo-app-seven-mu-97.vercel.app/) · [Repositorio](https://github.com/14BryanEspinoza/todo-app)                      |
+| Nica Page                    | Guía turística de Nicaragua con cinco secciones de contenido modeladas mediante Content Collections y TypeScript.                                     | Astro, Tailwind CSS, TypeScript, Collections       | [Ver demo](https://14bryanespinoza.github.io/nica-page/) · [Repositorio](https://github.com/14bryanespinoza/nica-page/)                |
+| Deli Hots                    | Landing y pedidos de restaurante, catálogo desde una API REST, carrusel e islands de Astro.                                                           | Astro, Tailwind CSS, TypeScript, API REST, Islands | [Ver demo](https://14bryanespinoza.github.io/deli-hots/) · [Repositorio](https://github.com/14bryanespinoza/deli-hots/)                |
+| Podia                        | Recreación de un challenge con foco en rendimiento, imágenes AVIF/WebP y sin fuentes externas.                                                        | Astro, Tailwind CSS, TypeScript                    | [Ver demo](https://14bryanespinoza.github.io/podia/) · [Repositorio](https://github.com/14bryanespinoza/podia/)                        |
+| Ableton                      | Recreación responsive de un challenge de Frontend Practice, con optimización de assets y fuentes.                                                     | Astro, Tailwind CSS, TypeScript                    | [Ver demo](https://14bryanespinoza.github.io/ableton/) · [Repositorio](https://github.com/14bryanespinoza/ableton/)                    |
 
 Los datos de cada proyecto viven en `src/content/projects/` y se ordenan numéricamente. Cada entrada define título, descripción, imagen, texto alternativo, temas, demo y repositorio.
 
@@ -106,14 +115,14 @@ Las versiones completas y rangos de dependencias se mantienen en `package.json` 
 
 Los niveles de dominio de esta lista son los que aparecen en la interfaz del sitio.
 
-| Área         | Tecnologías y nivel mostrado                                                                                                                             |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Frontend     | HTML5 (Avanzado), CSS3 (Avanzado), JavaScript (Intermedio), TypeScript (Intermedio), Tailwind CSS (Intermedio), Astro (Intermedio), React (Principiante) |
-| Herramientas | Git (Intermedio), GitHub (Intermedio), pnpm (Intermedio), Vite (Principiante)                                                                            |
-| Backend      | Node.js (Principiante), Express (Principiante)                                                                                                           |
-| Database     | PostgreSQL (Principiante), SQLite (Principiante)                                                                                                         |
-| Calidad      | ESLint (Intermedio), Prettier (Intermedio)                                                                                                               |
-| IA           | Antigravity (Intermedio), OpenCode (Intermedio), Warp Terminal (Intermedio)                                                                              |
+| Área         | Tecnologías y nivel mostrado                                                                                                                                                 |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Frontend     | HTML5 (Avanzado), CSS3 (Avanzado), JavaScript (Intermedio), TypeScript (Avanzado), Tailwind CSS (Intermedio), Astro (Intermedio), React (Intermedio), Zod (Intermedio)       |
+| Herramientas | Git (Intermedio), GitHub (Intermedio), pnpm (Intermedio), Vite (Intermedio), GitHub Actions (Intermedio), Vercel (Intermedio), Railway (Principiante), Docker (Principiante) |
+| Backend      | Node.js (Intermedio), Express (Intermedio), Sequelize (Principiante)                                                                                                         |
+| Database     | PostgreSQL (Principiante), SQLite (Intermedio)                                                                                                                               |
+| Calidad      | ESLint (Intermedio), Prettier (Intermedio), Vitest (Intermedio), Testing Library (Intermedio), Playwright (Principiante)                                                     |
+| IA           | Antigravity (Intermedio), OpenCode (Intermedio), Warp Terminal (Intermedio)                                                                                                  |
 
 ---
 
@@ -143,8 +152,8 @@ Los niveles de dominio de esta lista son los que aparecen en la interfaz del sit
 ├── src/
 │   ├── assets/
 │   │   ├── fonts/
-│   │   ├── Bryan.jpeg
-│   │   └── imágenes de los cuatro proyectos
+│   │   ├── Bryan.webp
+│   │   └── imágenes de los trece proyectos
 │   ├── components/
 │   │   ├── Badged.astro
 │   │   ├── BadgedCard.astro
